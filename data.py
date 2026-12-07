@@ -46,8 +46,8 @@ INVALID_LOGIN_DATA = {
 
 VALID_INGREDIENTS = {
     'ingredients': [
-        '60d3b41abdacab0026a733c6',
-        '609646e4dc916e00276b2870'
+        '6ae327a87e8698001b542b38',
+        '6ae327a87e8698001b542b3f'
     ]
 }
 
